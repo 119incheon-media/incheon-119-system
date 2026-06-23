@@ -1,0 +1,6 @@
+{
+  "name": "인천소방본부 상황판",
+  "description": "실시간 인천 지역 소방 재난 현황, 안전 및 신고 접수 지원, 심폐소생술 시뮬레이션 및 소방 안전 퀴즈를 제공하는 전용 포털 앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
